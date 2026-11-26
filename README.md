@@ -1,7 +1,7 @@
 ## Hello World! 🌎
 
 - 🎓 Estudante de Análise e Desenvolvimento de Sistemas da UTFPR
-- 🌱 No momento, atuo como Analista de TI focado em atividades de desenvolvimento e sustentação de aplicações de RPA em UiPath
+- 🌱 No momento, atuo como Analista de TI focado em atividades de desenvolvimento ServiceNow
 
 
   ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Luis-Spessoto&layout=compact&theme=dark)
